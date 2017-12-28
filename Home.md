@@ -1,2 +1,19 @@
-# VISION
+## VISION
 [Mockup della prima versione](https://github.com/BazzaLuca/ProgettoIngegneria/blob/master/MockupFirstRelease.pdf)
+
+IDEA INZIALE
+
+## COMPONENTS/ARCHITECTURE
+
+COSA HO USATO
+
+## ORGANIZATION
+
+BRANCHING E SUDDIVISIONE DEL LAVORO
+
+### USER STORIES
+
+PRIMA RELEASE FEATURES
+
+SECONDA RELEASE FEATURES
+
